@@ -54,18 +54,12 @@
 
 ![Database Schema](https://github.com/nita94/Welp/blob/main/drawSQL-welp-export-2023-10-03.png)
 
-## Table of Contents
+## Wireframe Images
 
-1. [Yelp Clone Project Features and User Stories](#yelp-clone-project-features-and-user-stories)
-   - [Core Features](#core-features)
-   - [User Stories](#user-stories)
-     - [User Reviews](#user-reviews)
-     - [Business Listings](#business-listings)
-2. [Database Schema](#database-schema)
-3. [WireFrame Images](#wireframe-images)
-   - [Add a Business](https://github.com/nita94/Welp/blob/main/yelp_add_a_business.png)
-   - [Add a Review](https://github.com/nita94/Welp/blob/main/yelp_add_a_review.png)
-   - [Home Page with Navbar](https://github.com/nita94/Welp/blob/main/yelp_home_navbar.png)
-   - [Home Page (Unsigned In)](https://github.com/nita94/Welp/blob/main/yelp_home_unsignedin.png)
-   - [User Profile](https://github.com/nita94/Welp/blob/main/yelp_user_profile.png)
+![Add a Business](https://github.com/nita94/Welp/blob/main/yelp_add_a_business.png)
+![Add a Review](https://github.com/nita94/Welp/blob/main/yelp_add_a_review.png)
+![Home Page with Navbar](https://github.com/nita94/Welp/blob/main/yelp_home_navbar.png)
+![Home Page (Unsigned In)](https://github.com/nita94/Welp/blob/main/yelp_home_unsignedin.png)
+![User Profile](https://github.com/nita94/Welp/blob/main/yelp_user_profile.png)
+
 
