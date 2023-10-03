@@ -22,7 +22,7 @@ Navigate back to the [Home Page](Home.md).
 - `name`
 - `address`
 - `description`
-- `average_rating` (Consider calculating this dynamically from the Reviews table)
+- `average_rating` (Calculating this dynamically from the Reviews table)
 - `created_at`
 - `updated_at`
 
