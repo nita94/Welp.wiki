@@ -3,20 +3,20 @@
 ## Core Features
 
 ### 1. Business Listings
-   - **Description:** Users can view and administrators can manage business listings.
+   - **Description:** Users can view business listings and manage their own listings.
    - **CRUD Operations:**
-     - **Create:** Administrators can add new businesses with details.
-     - **Read:** Users can view business details.
-     - **Update:** Administrators can modify business details.
-     - **Delete:** Administrators can remove businesses.
+     - **Create:** Business owners can add new businesses.
+     - **Read:** All users can view business details.
+     - **Update:** Business owners can modify their own business details.
+     - **Delete:** Business owners can remove their own businesses.
 
 ### 2. User Reviews
    - **Description:** Users can create, read, and manage their reviews for businesses.
    - **CRUD Operations:**
-     - **Create:** Users can add new reviews for businesses.
-     - **Read:** Users can view all reviews for a business.
-     - **Update:** Users can modify their reviews.
-     - **Delete:** Users can delete their reviews.
+     - **Create:** Users can add new reviews.
+     - **Read:** Users can view all reviews.
+     - **Update:** Users can modify their own reviews.
+     - **Delete:** Users can delete their own reviews.
 
 ## User Stories
 
@@ -26,13 +26,13 @@
    - Navigate to `/businesses` to view all businesses.
    - Click on a business to view details at `/businesses/:businessId`.
 
-**As an administrator, I want to be able to:**
+**As a business owner, I want to be able to:**
 - **Add a New Business (C):**
-   - Navigate to `/admin-panel/:userId` and add a new business.
+   - Navigate to `/add-business` and add a new business.
 - **Update Business Details (U):**
-   - Navigate to `/admin-panel/edit-business/:businessId` to edit business details.
+   - Navigate to `/businesses/edit/:businessId` to edit my business details.
 - **Remove a Business (D):**
-   - Delete a business listing at `/admin-panel/:userId`.
+   - Delete my business listing at `/businesses/delete/:businessId`.
 
 ### User Reviews
 **As a user, I want to be able to:**
@@ -43,6 +43,6 @@
 - **Update a Review (U):**
    - Navigate to `/reviews/edit/:reviewId` to edit my review.
 - **Delete a Review (D):**
-   - Delete my review at `/reviews/edit/:reviewId`.
+   - Delete my review at `/reviews/delete/:reviewId`.
 
 Navigate back to the [Home Page](Home.md).
