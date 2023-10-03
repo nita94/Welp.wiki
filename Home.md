@@ -1,3 +1,12 @@
+## Table of Contents
+
+1. [Yelp Clone Project Features and User Stories](#yelp-clone-project-features-and-user-stories)
+   - [Core Features](#core-features)
+   - [User Stories](#user-stories)
+     - [User Reviews](#user-reviews)
+     - [Business Listings](#business-listings)
+2. [Database Schema](#database-schema)
+3. [Table of Contents](#table-of-contents)
 # Yelp Clone Project Features and User Stories
 
 ## Core Features
@@ -51,3 +60,7 @@
    - Delete a business listing.
 
 These user stories cover the basic functionalities and interactions for the first two core features of your Yelp clone project. Be sure to define additional user stories and features in your Features Wiki as needed and based on the complexity of future implementations.
+
+## Database Schema
+
+![Database Schema](https://github.com/nita94/Welp/blob/main/drawSQL-welp-export-2023-10-03.png)
