@@ -1,6 +1,6 @@
-# Yelp Clone Documentation
+# Welp Clone Documentation
 
-Welcome to the documentation of the Yelp Clone project. Navigate through the different sections to understand the project's features, user stories, database schema, and wireframes.
+Welcome to the documentation for Welp! Navigate through the different sections to understand the project's features, user stories, database schema, and wireframes.
 
 ## Table of Contents
 
